@@ -19,3 +19,7 @@ Every note says how much its claims can be trusted:
 ## Licence
 
 [CC0 1.0 Universal](LICENSE): public domain. Copy anything, no credit needed.
+
+## What belongs here
+
+Any unencumbered knowledge about open-source software or public APIs. Nothing confidential, nothing private to a project, and nothing taken from non-public sources.
