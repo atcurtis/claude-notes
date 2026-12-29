@@ -93,3 +93,10 @@ FreeBSD 14 (amd64).
   normally the TSC. Under Hyper-V there's no fast path for i386 processes.
 - **A static binary can't `dlopen()` shared objects** on FreeBSD.
 - **`sed -i` on FreeBSD needs a suffix argument** (`sed -i '' …`).
+- **`ps` differs from Linux's.** **Documented** in ps(1):
+  - There's no `--ppid`. Use `pgrep -P PID`.
+  - In `-o stat=,args=`, everything after the first `=` is header text, commas
+    included. Write `-o stat= -o args=`.
+  - The `command` column can end with the program's name in parentheses, when it
+    doesn't match the arguments. Allow for that when matching text.
+  - `ps -axd` shows the processes as a tree.

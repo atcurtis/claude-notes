@@ -6,13 +6,16 @@ Each directory holds one group of knowledge:
 
 | Directory | Topic |
 |---|---|
-| `freebsd/` | FreeBSD behaviour: ttys, process groups, 32-bit compatibility, sysctls |
+| `freebsd/` | FreeBSD behaviour: ttys, process groups, locks, 32-bit compatibility, sysctls |
 | `git/` | Git and the GitHub CLI |
+| `java/` | Java libraries: streams, Vert.x, Netty, Rhino, Commons Text |
+| `javascript/` | Vue, bootstrap-vue-next and Vite upgrades |
 | `linux/` | Linux memory limits, OOM reports, namespaces, debugging |
 | `mariadb/` | MariaDB server internals, plugins, client and test suite |
+| `mpegts/` | MPEG transport streams and HLS |
 | `os2/` | OS/2 formats and internals: LX, EXEPACK, compression formats |
 | `qemu/` | Running guests under QEMU, mostly OS/2 |
-| `tooling/` | Toolchains, packaging, and developer tools on unusual platforms |
+| `tooling/` | Toolchains, packaging, GitHub Actions, and developer tools on unusual platforms |
 
 Every note says how much its claims can be trusted:
 - **documented**: from a vendor document or a source file, which is cited;
