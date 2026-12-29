@@ -15,7 +15,7 @@
 - **Value 4 is already taken,** so a new compression type can't use it.
 
 ## Sources for EXEPACK2
-- **A. Wynn and J. Wu, "The Effect of Compression on Performance in a Demand Paging System",** *The Journal of Systems and Software* 50 (2000) 151–170. It describes the Exepack2 token format, which is LZ77-based with short and long string tokens, and the LINK386 changes.
+- **A. Wynn and J. Wu, "The Effect of Compression on Performance in a Demand Paging System",** *The Journal of Systems and Software* 50 (2000) 151–170. A copy is available from Jie Wu's publication page at Temple University: <https://cis.temple.edu/~wu/research/publications/Publication_files/The%20Effect%20of%20Compression%20on%20Performance%20in%20a%20Demand%20Paging%20System.pdf>. It describes the Exepack2 token format, which is LZ77-based with short and long string tokens, and the LINK386 changes.
 - **How LINK386 chooses a page type.** Under `/EXEPACK:2` it emits the Exepack2 version of a page only if that is smaller than the iterated version and at least 512 bytes smaller than the plain one. Otherwise it emits the smaller of plain and iterated. **Documented** in the paper.
 - **They anticipated the naming.** The paper says further types might mean "/EXEPACK:3, /EXEPACK:4, etc."
 
